@@ -1,0 +1,675 @@
+/* ================= GLOBAL STYLES ================= */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+/* ================= NAVIGATION BAR ================= */
+.navbar {
+    background-color: #1E3A8A;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    margin: 0;
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.navbar ul li a {
+    color: #fdfdfc;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ================= HERO SECTION ================= */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #3498db;
+    color: white;
+}
+
+.hero h1 {
+    margin-bottom: 10px;
+}
+
+.hero input {
+    padding: 10px;
+    width: 300px;
+    border: none;
+    border-radius: 5px;
+}
+
+.hero button {
+    padding: 10px 15px;
+    border: none;
+    background-color: #1a252f;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero input:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+.hero-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* ================= FEATURED SECTION ================= */
+.featured {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+    text-align: center;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.card button {
+    padding: 8px 12px;
+    background-color: #3498db;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    opacity: 0.8;
+}
+
+/* ================= STATS SECTION ================= */
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+}
+
+.stat-box {
+    background: #ffffff;
+    padding: 25px 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+/* ================= CALL TO ACTION ================= */
+.cta {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #3498db;
+    color: white;
+}
+
+.cta button {
+    padding: 12px 25px;
+    font-size: 16px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: #ecf0f1;
+    background-color: #0e1720;
+    border: none;
+    cursor: pointer;
+}
+
+.cta button:hover {
+    background-color: #0f161c;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* SUBJECT.HTML */
+    
+        /* Active Navbar Link */
+        .active {
+            color: #f1c40f;
+        }
+
+        /* Subjects Header */
+        .subjects-header {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #ecf0f1;
+        }
+
+        .subjects-header h1 {
+            margin-bottom: 10px;
+        }
+
+        /* Subject Cards */
+        .subject-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            padding: 40px 20px;
+        }
+
+        .subject-card {
+            background: white;
+            width: 270px;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: 0.3s ease;
+        }
+
+        .subject-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+
+        .subject-card .icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .subject-card button {
+            padding: 8px 15px;
+            background-color: #3498db;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .subject-card button:hover {
+            background-color: #1a252f;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .subject-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            padding: 40px;
+        }
+
+        .subject-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .subject-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .subject-card .icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .subject-card button {
+            margin-top: 15px;
+            padding: 8px 15px;
+            border: none;
+            background-color: #2c3e50;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .subject-card button:hover {
+            background-color: #1a252f;
+        }
+
+/* ===== Upload Page Styling (Premium Version) ===== */
+
+        .upload-container {
+            max-width: 600px;
+            margin: 60px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .upload-container h1 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .upload-container p {
+            text-align: center;
+            margin-bottom: 30px;
+            color: gray;
+        }
+
+        .upload-form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .upload-form label {
+            margin-top: 15px;
+            font-weight: 600;
+        }
+
+        .upload-form input,
+        .upload-form select,
+        .upload-form textarea {
+            margin-top: 5px;
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        .upload-form textarea {
+            resize: vertical;
+        }
+
+        /* Drag & Drop File Box */
+        .file-upload-box {
+            border: 2px dashed #ccc;
+            padding: 25px;
+            text-align: center;
+            margin-top: 10px;
+            border-radius: 8px;
+            background: #f9f9f9;
+            transition: 0.3s ease;
+        }
+
+        .file-upload-box:hover {
+            border-color: #2c3e50;
+            background: #f1f1f1;
+        }
+
+        .file-upload-box input[type="file"] {
+            margin-top: 10px;
+        }
+
+        /* File Note */
+        .note {
+            font-size: 12px;
+            color: gray;
+            margin-top: 5px;
+        }
+
+        /* Submit Button */
+        .upload-form button {
+            margin-top: 25px;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            background-color: #2c3e50;
+            color: white;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s ease;
+        }
+
+        .upload-form button:hover {
+            background-color: #1a252f;
+        }
+
+        /* Success Message */
+        .success-message {
+            display: none;
+            text-align: center;
+            margin-top: 20px;
+            color: green;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+/* ===== Search Page Dashboard Styling ===== */
+
+        .search-container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .search-container h1 {
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 28px;
+        }
+
+        /* Search Bar */
+        .search-bar {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .search-bar input {
+            width: 50%;
+            padding: 12px;
+            font-size: 15px;
+            border-radius: 6px 0 0 6px;
+            border: 1px solid #ccc;
+        }
+
+        .search-bar button {
+            padding: 12px 22px;
+            font-size: 15px;
+            border: none;
+            background-color: #2c3e50;
+            color: white;
+            border-radius: 0 6px 6px 0;
+            cursor: pointer;
+        }
+
+        .search-bar button:hover {
+            background-color: #1a252f;
+        }
+
+        /* Summary */
+        .search-summary {
+            text-align: center;
+            margin-bottom: 25px;
+            color: gray;
+            font-size: 15px;
+        }
+
+        /* Layout */
+        .search-layout {
+            display: flex;
+            gap: 25px;
+            align-items: flex-start;
+        }
+
+        /* Filter Panel */
+        .filter-panel {
+            flex: 2; /* 20% width */
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            height: fit-content;  /* removes ugly vertical empty space */
+            display: flex;
+            flex-direction: column;
+        }
+
+        .filter-panel h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .filter-panel label {
+            margin-top: 12px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .filter-panel select {
+            margin-top: 5px;
+            padding: 7px;
+            font-size: 14px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        /* Results Section */
+        .results-container {
+            flex: 8; /* 80% width */
+            display: flex;
+            flex-direction: column;
+            gap: 15px;  /* reduced empty spacing */
+        }
+
+        /* Result Cards */
+        .result-card {
+            background: white;
+            padding: 15px;   /* reduced padding */
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: 0.3s ease;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .result-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .result-card h3 {
+            font-size: 20px;
+            margin-bottom: 6px;
+        }
+
+        .result-card p {
+            font-size: 15px;
+            margin-bottom: 6px;
+            color: #555;
+        }
+
+        /* Download Button */
+        .result-card button {
+            padding: 12px 22px;
+            font-size: 15px;
+            font-weight: bold;
+            border: none;
+            background-color: #2c3e50;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .result-card button:hover {
+            background-color: #1a252f;
+        }
+
+        /* No Results Box */
+        .no-results {
+            padding: 15px;
+            background: #f8f8f8;
+            border-radius: 8px;
+            text-align: center;
+            color: gray;
+            font-style: italic;
+        }
+
+/* ===== Login Page Styling ===== */
+
+        .login-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 60px 0;
+        }
+
+        .login-card {
+            background: white;
+            width: 400px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        .login-card h1 {
+            margin-bottom: 10px;
+            font-size: 26px;
+        }
+
+        .login-card p {
+            color: gray;
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+
+        .login-card form {
+            display: flex;
+            flex-direction: column;
+            text-align: left;
+        }
+
+        .login-card label {
+            margin-bottom: 5px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .login-card input {
+            padding: 12px;
+            margin-bottom: 18px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        .login-card input:focus {
+            outline: none;
+            border-color: #2c3e50;
+        }
+
+        .login-card button {
+            padding: 12px;
+            background-color: #2c3e50;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        .login-card button:hover {
+            background-color: #1a252f;
+        }
+
+        .login-footer {
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        .login-footer a {
+            color: #2c3e50;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .login-footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Extra Professional Login Styling */
+
+        .login-options {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            font-size: 13px;
+        }
+
+        .login-options a {
+            text-decoration: none;
+            color: #2c3e50;
+            font-weight: 600;
+        }
+
+        .login-options a:hover {
+            text-decoration: underline;
+        }
+
+        .remember {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 13px;
+        }
+
+/* Smooth Input Transition */
+.login-card input {
+    padding: 12px;
+    margin-bottom: 18px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+/* Glow + Slight Expand on Focus */
+.login-card input:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.4);
+    transform: scale(1.02);
+}
+
+/* Hide placeholder smoothly when clicked */
+.login-card input:focus::placeholder {
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+/* Smooth placeholder transition */
+.login-card input::placeholder {
+    transition: opacity 0.2s ease;
+}
+
+/* Navbar Layout Fix */
+.left-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.logo {
+    margin: 0;
+}

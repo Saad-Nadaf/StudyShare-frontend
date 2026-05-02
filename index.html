@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>StudyShare</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar">
+        <div class="left-nav">
+            <h2 class="logo" style="color: #ffffff;">StudyShare</h2>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="login.html" class="active">Login</a></li>
+                <li><a href="subjects.html">Subjects</a></li>
+                <li><a href="search.html">Search</a></li>
+                <li><a href="upload.html">Upload</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Share & Access Study Materials Easily</h1>
+            <p>Upload notes, download PDFs, and help your classmates.</p>
+
+            <div class="search-box">
+                <input type="text" placeholder="Search materials..." />
+                <button>Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FEATURED MATERIALS ================= -->
+    <section class="featured">
+        <h2>💡 Featured Materials</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>📒 Java Notes</h3>
+                <p>Complete OOP Concepts</p>
+                <button>Download</button>
+            </div>
+
+            <div class="card">
+                <h3>📒 Python Basics</h3>
+                <p>Beginner Friendly Guide</p>
+                <button>Download</button>
+            </div>
+
+            <div class="card">
+                <h3>📒 Computer Networks</h3>
+                <p>Important Exam Questions</p>
+                <button>Download</button>
+            </div>
+
+            <div class="card">
+                <h3>📒 DBMS Notes</h3>
+                <p>SQL & Normalization</p>
+                <button>Download</button>
+            </div>
+
+            <div class="card">
+                <h3>📒 Data Structures</h3>
+                <p>Complete DSA Guide</p>
+                <button>Download</button>
+            </div>
+
+            <div class="card">
+                <h3>📒 Operating System</h3>
+                <p>Process & Memory Management</p>
+                <button>Download</button>
+            </div>
+
+            <div class="card">
+                <h3>📒 Computer Networks</h3>
+                <p>OSI Model, TCP/IP, Protocols</p>
+                <button>Download</button>
+            </div>
+
+            <div class="card">
+                <h3>📒 Android Development</h3>
+                <p>Activities, Layouts, UI Design
+
+</p>
+                <button>Download</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= STATS SECTION ================= -->
+    <section class="stats">
+        <div class="stat-box">
+            <h2>500+</h2>
+            <p>Study Materials</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>1,200+</h2>
+            <p>Active Students</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>300+</h2>
+            <p>Daily Downloads</p>
+        </div>
+    </section>
+
+    <!-- ================= CALL TO ACTION ================= -->
+    <section class="cta">
+        <h2>Start Sharing Your Notes Today 🚀</h2>
+        <p>Be a part of our incredible Journey 📔</p>
+        <button>Upload Now</button>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <p>© 2026 StudyShare | Made for Hackathon 💙</p>
+    </footer>
+
+    <!-- ================= JAVASCRIPT ================= -->
+    <script>
+        function toggleMenu() {
+            document.getElementById("sidebar").classList.toggle("show");
+        }
+
+        function setActive(element) {
+            const links = document.querySelectorAll(".sidebar a");
+            links.forEach(link => link.classList.remove("active"));
+            element.classList.add("active");
+        }
+    </script>
+
+</body>
+</html>

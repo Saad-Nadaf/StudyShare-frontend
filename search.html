@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search Results - StudyShare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="left-nav">
+            <h2 class="logo">StudyShare</h2>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="subjects.html">Subjects</a></li>
+                <li><a href="search.html" class="active">Search</a></li>
+                <li><a href="upload.html">Upload</a></li>
+                
+            </ul>
+        </div>
+    </nav>
+
+    <div class="search-container">
+
+        <h1>Search Study Materials</h1>
+
+        <!-- Search Bar -->
+        <div class="search-bar">
+            <input type="text" placeholder="Search by subject, title, keyword...">
+            <button>Search</button>
+        </div>
+
+        <!-- Search Summary -->
+        <div class="search-summary">
+            <p>Showing results for: <strong>"Java"</strong></p>
+            <p>3 materials found</p>
+        </div>
+
+        <!-- Layout -->
+        <div class="search-layout">
+
+            <!-- Filter Panel -->
+            <div class="filter-panel">
+                <h3>Filter</h3>
+
+                <label>Semester</label>
+                <select>
+                    <option>All</option>
+                    <option>Semester 1</option>
+                    <option>Semester 2</option>
+                    <option>Semester 3</option>
+                    <option>Semester 4</option>
+                    <option>Semester 5</option>
+                    <option>Semester 6</option>
+                </select>
+
+                <label>Subject</label>
+                <select>
+                    <option>All</option>
+                    <option>Java Programming</option>
+                    <option>Python Programming</option>
+                    <option>Database Management</option>
+                </select>
+            </div>
+
+            <!-- Results -->
+            <div class="results-container">
+
+                <div class="result-card">
+                    <h3>Java OOP Notes</h3>
+                    <p><strong>Subject:</strong> Java Programming</p>
+                    <p><strong>Semester:</strong> 3</p>
+                    <p><strong>Uploaded by:</strong> Admin</p>
+                    <button>Download</button>
+                </div>
+
+                <div class="result-card">
+                    <h3>Advanced Java PDF</h3>
+                    <p><strong>Subject:</strong> Java Programming</p>
+                    <p><strong>Semester:</strong> 4</p>
+                    <p><strong>Uploaded by:</strong> Rahul</p>
+                    <button>Download</button>
+                </div>
+
+                <div class="result-card">
+                    <h3>Java Swing Guide</h3>
+                    <p><strong>Subject:</strong> Java Programming</p>
+                    <p><strong>Semester:</strong> 5</p>
+                    <p><strong>Uploaded by:</strong> Admin</p>
+                    <button>Download</button>
+                </div>
+
+                <!-- No Results Example -->
+                <div class="no-results">
+                    No materials found. Try different keywords.
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+        © 2026 StudyShare | All Rights Reserved
+    </div>
+
+</body>
+</html>

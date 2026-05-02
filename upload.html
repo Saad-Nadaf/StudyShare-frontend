@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload Materials - StudyShare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="left-nav">
+            <h2 class="logo">StudyShare</h2>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="subjects.html">Subjects</a></li>
+                <li><a href="search.html">Search</a></li>
+                <li><a href="upload.html" class="active">Upload</a></li>
+             
+            </ul>
+        </div>
+    </nav>
+
+    <div class="upload-container">
+        <h1>Upload Study Material</h1>
+        <p>Share your notes and help others learn.</p>
+
+        <form class="upload-form">
+
+            <!-- Semester -->
+            <label>Semester</label>
+            <select required>
+                <option value="">Select Semester</option>
+                <option>Semester 1</option>
+                <option>Semester 2</option>
+                <option>Semester 3</option>
+                <option>Semester 4</option>
+                <option>Semester 5</option>
+                <option>Semester 6</option>
+            </select>
+
+            <!-- Subject -->
+            <label>Subject</label>
+            <select required>
+                <option value="">Select Subject</option>
+                <option>Java Programming</option>
+                <option>Python Programming</option>
+                <option>Computer Networks</option>
+                <option>Database Management</option>
+                <option>Data Structures</option>
+                <option>Operating System</option>
+                <option>Android Development</option>
+                <option>Software Engineering</option>
+                <option>Cyber Security</option>
+                <option>Cloud Computing</option>
+                <option>Data Analytics</option>
+                <option>Discrete Mathematics</option>
+            </select>
+
+            <!-- Title -->
+            <label>Title</label>
+            <input type="text" placeholder="Enter material title" required>
+
+            <!-- Description -->
+            <label>Description</label>
+            <textarea rows="4" placeholder="Enter short description"></textarea>
+
+            <!-- File Upload -->
+            <label>Upload File</label>
+            <div class="file-upload-box">
+                <p>Drag & Drop your file here</p>
+                <span>or</span><br>
+                <input type="file" accept=".pdf,.doc,.docx,.ppt,.pptx" required>
+            </div>
+            <small class="note">Max file size: 10MB | PDF, DOC, PPT only</small>
+
+            <!-- Submit -->
+            <button type="submit">Upload Material</button>
+
+        </form>
+
+        <!-- Success Message -->
+        <div class="success-message" id="successMsg">
+            Material uploaded successfully!
+        </div>
+
+    </div>
+
+    <div class="footer">
+        © 2026 StudyShare | All Rights Reserved
+    </div>
+
+    <!-- Success Script -->
+    <script>
+        document.querySelector(".upload-form").addEventListener("submit", function(e){
+            e.preventDefault();
+            document.getElementById("successMsg").style.display = "block";
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
